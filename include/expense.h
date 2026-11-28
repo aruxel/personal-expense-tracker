@@ -6,6 +6,9 @@
 /* expense.h - data model for a single expense record */
 
 #define MAX_EXPENSES 100
+#define DESCRIPTION_SIZE 100
+#define CATEGORY_SIZE 30
+#define DATE_SIZE 11
 
 typedef enum {
     FOOD =1,
@@ -18,10 +21,10 @@ typedef enum {
 
 typedef struct {
     unsigned int id;
-    char description[100];
+    char description [DESCRIPTION_SIZE];
     double amount;
-    char category[30];
-    char date[11];
+    char category[CATEGORY_SIZE];
+    char date[DATE_SIZE];
 } Expense;
 
 typedef struct {
