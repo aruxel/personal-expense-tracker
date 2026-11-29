@@ -53,4 +53,6 @@ int add_expense(
     const char *date
 );
 
+void view_expenses(const ExpenseList *list);
+
 #endif

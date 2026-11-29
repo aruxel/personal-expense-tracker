@@ -50,3 +50,22 @@ int add_expense(
 
     return 1;
 }
+
+void view_expenses(const ExpenseList *list) {
+    if (list->count == 0) {
+        printf("No expenses recorded yet.\n");
+        return;
+    }
+
+    printf("%4s %-10s %-14s %10s %s\n", 
+        "ID", "Date", "Category", "Amount", "Description");
+    printf("----  ----------  --------------  ----------  -----------\n");
+
+    for (size_t i = 0; i < list->count; i++) {
+        const Expense *e = &list->items[i];
+        printf("%4u %-10s %-14s %10.2f %s\n",
+            e->id, e->date, e->category, e->amount, e->description);
+    }
+
+    printf("\nTotal records: %zu\n", list->count);
+}
