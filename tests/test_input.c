@@ -42,7 +42,7 @@ int main(void) {
         } else if (status == INPUT_TOO_LONG) {
             printf("line %d: TOO_LONG\n", i);
         } else {
-            printf("line %d: EIF\n", i);
+            printf("line %d: EOF\n", i);
         }
     }
 
