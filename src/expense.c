@@ -57,13 +57,13 @@ void view_expenses(const ExpenseList *list) {
         return;
     }
 
-    printf("%4s %-10s %-14s %10s %s\n", 
+    printf("%4s  %-10s  %-14s  %10s  %s\n", 
         "ID", "Date", "Category", "Amount", "Description");
     printf("----  ----------  --------------  ----------  -----------\n");
 
     for (size_t i = 0; i < list->count; i++) {
         const Expense *e = &list->items[i];
-        printf("%4u %-10s %-14s %10.2f %s\n",
+        printf("%4u  %-10s  %-14s  %10.2f  %s\n",
             e->id, e->date, e->category, e->amount, e->description);
     }
 
